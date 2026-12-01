@@ -258,3 +258,4 @@
 - [ ] 容量目标 2 万条航次，10 万条只做压力演练。
 - [ ] 两条系统预置标色规则（ETA 超期未更新标暖橙、已抵卸港缺实际离装港标砖红）的口径。
 - [ ] 进度表与平台仓库实际状态核对：进度表写协作台前端未开始、后端在 `feat/vessel-board` 未合并，但 Codex 在平台仓库 `1167a10` 已读到 `client/src/pages/Board/` 和 `/api/board`。
+- [ ] **（2026-12-01 Leyinet 决定）先做 S0 静态 Demo 再定是否采用 AG Grid**：交 CodeArts 执行，等 `prototype/grid-demo/REPORT.md` 出来，按任务书第 6 节三档判定；上面六项确认以此结论为前提。
