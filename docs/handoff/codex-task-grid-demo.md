@@ -1,6 +1,6 @@
-# CodeArts 任务书：表格底座静态 Demo 验证（S0）
+# Codex 任务书：表格底座静态 Demo 验证（S0）
 
-2026-12-01。状态：**计划中，未开始**。背景与总体方案见 `docs/handoff/grid-upgrade-plan.md`。Leyinet 决定：不直接开工，先做一页静态 Demo，量过成本和体积再决定是否采用 AG Grid。本任务书交 CodeArts 执行，验收和决策由 Leyinet 与主控（Claude）完成。
+2026-12-01。状态：**计划中，未开始**。背景与总体方案见 `docs/handoff/grid-upgrade-plan.md`。Leyinet 决定：不直接开工，先做一页静态 Demo，量过成本和体积再决定是否采用 AG Grid。本任务书交 Codex 执行，验收和决策由 Leyinet 与主控（Claude）完成。
 
 ## 1. 目标
 
