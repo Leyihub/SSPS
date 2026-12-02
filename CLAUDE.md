@@ -60,6 +60,7 @@
 - `docs/schema/`：多维表格 T01–T10、应用库 D01–D15、状态推导规则、迁移清洗规则
 - `docs/schema/field-groups.md`：字段组 G01–G13、岗位授权、接力规则、视图（2026-11-16 确认，修改权限以它为准；代码尚未实现）
 - `docs/handoff/vessel-dynamics-rebuild-plan.md`：船舶动态业务体系重构总方案与分期（P04 由航次列表改为「船舶动态」协作台，原型 `prototype/P04-vessel-board.html`）
+- `docs/handoff/grid-upgrade-plan.md`：协作台表格能力升级实施计划（AG Grid Community + 查询下推 PostgreSQL + 自建条件查询 / 视图 / 标色，2026-12-01 起草，计划中；先做 S0 静态 Demo 验证再定，任务书 `docs/handoff/codex-task-grid-demo.md` 交 Codex）
 - `docs/schema/base-build-checklist.md`：多维表格建设清单（Leyinet 在飞书里照着逐项建表、勾选）
 - `docs/schema/base-plan.json`：建表清单的机器可读版（`node scripts/build-base-plan.mjs` 生成）；`docs/schema/base-build-agent-prompt.md`：本机 agent 建表的步骤与提示词
 - `docs/development-workflow.md`：开发阶段的流程、环节衔接、Leyinet 需要推进的前置条件、开发进度表
